@@ -144,7 +144,7 @@
           }:
           let
             python = pkgs.python313;
-            nodejs = pkgs.nodejs_24;
+            nodejs = pkgs.nodejs_26;
             devPackagesNoPy = [
               pkgs.process-compose
               pkgs.redis # For the CLI
