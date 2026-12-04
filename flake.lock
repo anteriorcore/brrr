@@ -18,11 +18,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792740041,
-        "narHash": "sha256-1SUoTwJzt84B++Y936NNMdzGARvDdOktVFF9t58d+KA=",
+        "lastModified": 1794514086,
+        "narHash": "sha256-ZXYmy1rOvi+cdd9wLynbjBCpm4wyFyI3gMwRsO/RG88=",
         "owner": "anteriorcore",
         "repo": "tools",
-        "rev": "f77de289083dbb9e6f32b3b1dc0cc03c0c5be59c",
+        "rev": "5223ea2667107af352abeb3cb5b788048508fd84",
         "type": "github"
       },
       "original": {
